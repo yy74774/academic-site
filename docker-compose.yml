@@ -1,0 +1,7 @@
+services:
+  academic-site:
+    build: .
+    container_name: academic-site
+    restart: unless-stopped
+    ports:
+      - "8099:80"
