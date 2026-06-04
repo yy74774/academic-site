@@ -3,174 +3,196 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Junfeng Ren, PhD candidate in geotechnical engineering at École Nationale des Ponts et Chaussées and Laboratoire Navier." data-i18n-attr="content:meta.description" />
+    <meta
+      name="description"
+      content="Junfeng Ren, PhD candidate in geotechnical engineering at École Nationale des Ponts et Chaussées and Laboratoire Navier."
+      data-i18n-attr="content:meta.description"
+    />
     <title data-i18n="meta.title">Junfeng Ren | Academic Website</title>
-    <link rel="stylesheet" href="styles.css?v=20260509-3" />
+    <link rel="stylesheet" href="styles.css?v=20260604-1" />
   </head>
   <body>
-    <header class="site-header">
+    <header class="topbar">
       <a class="brand" href="#top" aria-label="Back to home" data-i18n-attr="aria-label:brand.home">
-        <span class="brand-mark">J</span>
-        <span>Junfeng</span>
+        <span data-i18n="brand.name">Junfeng Ren</span>
       </a>
-      <nav class="nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
-        <a href="#research" data-i18n="nav.research">Research</a>
-        <a href="#publications" data-i18n="nav.publications">Publications</a>
-        <a href="#teaching" data-i18n="nav.teaching">Education</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-      </nav>
-      <div class="header-actions">
+      <div class="topbar-actions">
+        <nav class="nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#news" data-i18n="nav.news">News</a>
+          <a href="#publications" data-i18n="nav.publications">Publications</a>
+          <a href="#posters" data-i18n="nav.posters">Posters</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
         <div class="language-switcher" aria-label="Language selector" data-i18n-attr="aria-label:language.label">
           <button class="language-option is-active" type="button" data-lang="en">EN</button>
           <button class="language-option" type="button" data-lang="fr">FR</button>
           <button class="language-option" type="button" data-lang="zh">中文</button>
         </div>
         <button
-          class="nav-toggle"
+          class="menu-toggle"
           type="button"
-          aria-label="Open navigation"
+          aria-label="Open menu"
           aria-expanded="false"
           data-i18n-attr="aria-label:nav.open"
         >
-          <span></span>
-          <span></span>
+          <span data-i18n="nav.menu">Menu</span>
         </button>
       </div>
     </header>
 
-    <main id="top">
-      <section class="hero section-band">
-        <div class="hero-copy">
-          <p class="eyebrow" data-i18n="hero.eyebrow">Personal Academic Website</p>
-          <h1>Junfeng Ren</h1>
-          <p class="lead" data-i18n="hero.lead">
-            I am a PhD candidate in geotechnical engineering at École Nationale des Ponts et Chaussées and Laboratoire Navier, studying the thermo-hydro-mechanical behaviour of Callovo-Oxfordian claystone for deep geological disposal of radioactive waste.
-          </p>
-          <div class="hero-actions" aria-label="Primary actions" data-i18n-attr="aria-label:hero.actions">
-            <a class="button primary" href="#publications" data-i18n="hero.publications">View publications</a>
-            <a class="button secondary" href="mailto:junfeng.ren@enpc.fr" data-i18n="hero.email">Email me</a>
-          </div>
+    <main id="top" class="page">
+      <section class="profile-card card" aria-labelledby="profile-name">
+        <div class="avatar" aria-hidden="true">
+          <span>JR</span>
         </div>
-        <div class="hero-visual" aria-label="Research network diagram" data-i18n-attr="aria-label:hero.visual">
-          <div class="visual-card focus-node">
-            <span>Rock Mechanics</span>
-            <strong>Thermo-Hydro-Mechanical Behaviour</strong>
-          </div>
-          <div class="visual-card node n1">Claystone</div>
-          <div class="visual-card node n2">Testing</div>
-          <div class="visual-card node n3">MFront</div>
-          <div class="visual-card node n4">FEniCSx</div>
-          <div class="connection c1"></div>
-          <div class="connection c2"></div>
-          <div class="connection c3"></div>
+        <h1 id="profile-name" data-i18n="profile.name">Junfeng Ren</h1>
+        <p class="profile-role" data-i18n="profile.role">PhD Candidate in Geotechnical Engineering</p>
+        <p class="profile-affiliation" data-i18n="profile.affiliation">
+          École Nationale des Ponts et Chaussées · Laboratoire Navier
+        </p>
+        <a class="profile-email" href="mailto:junfeng.ren@enpc.fr">junfeng.ren@enpc.fr</a>
+        <div class="social-links" aria-label="Profile links" data-i18n-attr="aria-label:profile.links">
+          <a href="https://link.springer.com/article/10.1007/s00603-026-05597-7" aria-label="Springer article">S</a>
+          <a href="https://www.researchgate.net/profile/Junfeng-Ren?ev=hdr_xprf" aria-label="ResearchGate">RG</a>
+          <a href="https://www.linkedin.com/in/junfeng-ren/" aria-label="LinkedIn">in</a>
         </div>
       </section>
 
-      <section class="intro">
-        <div>
-          <h2 data-i18n="intro.title">Profile</h2>
-          <p data-i18n="intro.body">
-            My doctoral work combines laboratory testing, constitutive modelling, and finite element simulation to understand the coupled response of saturated claystone under thermal, hydraulic, and mechanical loadings.
-          </p>
-        </div>
-        <dl class="quick-facts" aria-label="Quick facts" data-i18n-attr="aria-label:intro.factsLabel">
-          <div>
-            <dt data-i18n="facts.positionLabel">Position</dt>
-            <dd data-i18n="facts.position">PhD Candidate in Geotechnical Engineering</dd>
-          </div>
-          <div>
-            <dt data-i18n="facts.affiliationLabel">Affiliation</dt>
-            <dd data-i18n="facts.affiliation">École Nationale des Ponts et Chaussées · Laboratoire Navier</dd>
-          </div>
-          <div>
-            <dt data-i18n="facts.locationLabel">Location</dt>
-            <dd data-i18n="facts.location">Paris, France</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="research" class="section">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="research.eyebrow">Research</p>
-          <h2 data-i18n="research.title">Research Areas</h2>
-        </div>
-        <ul class="research-bullets">
-          <li data-i18n="research.point1">Experimental THM characterization of Callovo-Oxfordian claystone through isotropic and triaxial tests under coupled loading paths.</li>
-          <li data-i18n="research.point2">Constitutive modelling of anisotropy, viscoplasticity, and thermal compaction, with implementation in MFront.</li>
-          <li data-i18n="research.point3">Finite element simulations in FEniCSx for laboratory tests and underground structure response.</li>
+      <section id="about" class="card section-card">
+        <h2 data-i18n="about.title">About Me</h2>
+        <p data-i18n="about.body1">
+          I work on the thermo-hydro-mechanical behaviour of Callovo-Oxfordian claystone for the deep geological disposal of radioactive waste.
+        </p>
+        <p data-i18n="about.body2">
+          My research combines laboratory testing, constitutive modelling and finite-element simulation to evaluate how in situ thermal loading affects poro-mechanical and viscoplastic behaviour.
+        </p>
+        <ul class="compact-list">
+          <li data-i18n="about.point1">Experimental isotropic and triaxial THM testing</li>
+          <li data-i18n="about.point2">Poro-elasto-viscoplastic constitutive modelling in MFront</li>
+          <li data-i18n="about.point3">Numerical simulation with FEniCSx</li>
         </ul>
       </section>
 
-      <section id="publications" class="section section-muted">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="publications.eyebrow">Selected Publications</p>
-          <h2 data-i18n="publications.title">Publications</h2>
+      <section class="card section-card">
+        <h2 data-i18n="education.title">Education</h2>
+        <div class="timeline-list">
+          <article>
+            <div>
+              <h3 data-i18n="education.phd.title">PhD in Geotechnical Engineering</h3>
+              <p data-i18n="education.phd.meta">École Nationale des Ponts et Chaussées, Laboratoire Navier</p>
+              <p data-i18n="education.phd.extra">Supervisors: Siavash Ghabezloo, Patrick Dangla, Philipp Braun</p>
+            </div>
+            <time>2022-2026</time>
+          </article>
+          <article>
+            <div>
+              <h3 data-i18n="education.engineer.title">Engineering Degree in Civil Engineering</h3>
+              <p data-i18n="education.engineer.meta">École Nationale des Ponts et Chaussées, double degree</p>
+            </div>
+            <time>2019-2021</time>
+          </article>
+          <article>
+            <div>
+              <h3 data-i18n="education.master.title">Master's Degree in Highway Engineering</h3>
+              <p data-i18n="education.master.meta">Southeast University, double degree</p>
+            </div>
+            <time>2018-2022</time>
+          </article>
+          <article>
+            <div>
+              <h3 data-i18n="education.bachelor.title">Bachelor's Degree in Road Engineering</h3>
+              <p data-i18n="education.bachelor.meta">Southeast University</p>
+            </div>
+            <time data-i18n="education.bachelor.time">Bachelor</time>
+          </article>
+        </div>
+      </section>
+
+      <section id="news" class="card section-card">
+        <h2 data-i18n="news.title">News</h2>
+        <div class="news-list">
+          <article>
+            <time>2026</time>
+            <p data-i18n="news.paper">
+              Article published in Rock Mechanics and Rock Engineering.
+            </p>
+            <a href="https://link.springer.com/article/10.1007/s00603-026-05597-7" data-i18n="links.readMore">Read more</a>
+          </article>
+          <article>
+            <time>2025</time>
+            <p data-i18n="news.conference">
+              Conference contribution presented at the 3rd International Conference on Energy Geotechnics.
+            </p>
+            <a href="https://www.researchgate.net/publication/398031778_Laboratory_and_numerical_investigation_on_the_poro-elasto-visco-plastic_behaviour_of_in-situ_heated_Callovo-Oxfordian_claystone" data-i18n="links.readMore">Read more</a>
+          </article>
+          <article>
+            <time>2025</time>
+            <p data-i18n="news.poster">
+              Poster materials will be added here.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="publications" class="card section-card">
+        <div class="section-title-row">
+          <h2 data-i18n="publications.title">Selected Publications</h2>
+          <a href="https://www.researchgate.net/profile/Junfeng-Ren?ev=hdr_xprf" data-i18n="publications.viewAll">view all</a>
         </div>
         <div class="publication-list">
-          <article class="publication">
-            <p class="pub-year">2026</p>
-            <div>
-              <h3>Poro-elasto-viscoplastic behaviour of in-situ heated Callovo-Oxfordian claystone: Laboratory investigation and constitutive modelling</h3>
-              <p><strong>Ren J.</strong>, Braun P., Plúa C., Vu M.N., Armand G., Ghabezloo S.</p>
-              <p class="venue">Rock Mechanics and Rock Engineering, under revision</p>
+          <article class="publication-item">
+            <p class="pub-type" data-i18n="publications.journal.type">Journal article · Open access</p>
+            <h3>Poro-elasto-viscoplastic Behaviour of In Situ-Heated Callovo-Oxfordian Claystone: Laboratory Investigation and Constitutive Modelling</h3>
+            <p><strong>Junfeng Ren</strong>, Philipp Braun, Carlos Plúa, Minh-Ngoc Vu, Gilles Armand, Siavash Ghabezloo</p>
+            <p class="venue">Rock Mechanics and Rock Engineering, 2026</p>
+            <div class="inline-links">
+              <a href="https://link.springer.com/article/10.1007/s00603-026-05597-7">Springer</a>
+              <a href="https://link.springer.com/content/pdf/10.1007/s00603-026-05597-7.pdf">PDF</a>
             </div>
           </article>
-          <article class="publication">
-            <p class="pub-year">2025</p>
-            <div>
-              <h3>Thermal compaction, plastic expansion, and their interaction: Thermo-mechanical behaviour of a saturated shale</h3>
-              <p><strong>Ren J.</strong>, Braun P., Plúa C., Vu M.N., Armand G., Ghabezloo S.</p>
-              <p class="venue">Manuscript in preparation</p>
+          <article class="publication-item">
+            <p class="pub-type" data-i18n="publications.conference.type">Conference paper</p>
+            <h3>Laboratory and Numerical Investigation on the Poro-Elasto-Visco-Plastic Behaviour of In-Situ Heated Callovo-Oxfordian Claystone</h3>
+            <p><strong>Junfeng Ren</strong>, Philipp Braun, Siavash Ghabezloo, Carlos Plúa, Minh Ngoc Vu</p>
+            <p class="venue">3rd International Conference on Energy Geotechnics, Paris, 2025</p>
+            <div class="inline-links">
+              <a href="https://www.researchgate.net/publication/398031778_Laboratory_and_numerical_investigation_on_the_poro-elasto-visco-plastic_behaviour_of_in-situ_heated_Callovo-Oxfordian_claystone">ResearchGate</a>
+              <a href="https://hal.science/hal-05343999v1">HAL</a>
             </div>
           </article>
         </div>
       </section>
 
-      <section id="teaching" class="section section-muted two-column">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="teaching.eyebrow">Education & Experience</p>
-          <h2 data-i18n="teaching.title">Education</h2>
+      <section id="posters" class="card section-card">
+        <div class="section-title-row">
+          <h2 data-i18n="posters.title">Posters</h2>
+          <span data-i18n="posters.note">reserved for upcoming uploads</span>
         </div>
-        <div class="timeline compact-timeline">
-          <article>
-            <time>2022-2026</time>
-            <h3 data-i18n="teaching.item1.title">PhD in Geotechnical Engineering</h3>
-            <p data-i18n="teaching.item1.body">École Nationale des Ponts et Chaussées, Laboratoire Navier. Supervisors: Siavash Ghabezloo, Patrick Dangla, Philipp Braun.</p>
+        <div class="poster-grid">
+          <article class="poster-slot">
+            <span>01</span>
+            <h3 data-i18n="posters.slot1">Conference poster</h3>
+            <p data-i18n="posters.placeholder">Placeholder</p>
           </article>
-          <article>
-            <time>2019-2021</time>
-            <h3 data-i18n="teaching.item2.title">Engineering Degree in Civil Engineering</h3>
-            <p data-i18n="teaching.item2.body">Double degree at École Nationale des Ponts et Chaussées.</p>
+          <article class="poster-slot">
+            <span>02</span>
+            <h3 data-i18n="posters.slot2">Award poster</h3>
+            <p data-i18n="posters.placeholder">Placeholder</p>
           </article>
-          <article>
-            <time>2018-2022</time>
-            <h3 data-i18n="teaching.item3.title">Master’s Degree in Highway Engineering</h3>
-            <p data-i18n="teaching.item3.body">Southeast University, double-degree programme.</p>
-          </article>
-          <article>
-            <time data-i18n="teaching.bachelorTime">Bachelor</time>
-            <h3 data-i18n="teaching.item4.title">Bachelor’s Degree in Road Engineering</h3>
-            <p data-i18n="teaching.item4.body">Southeast University.</p>
-          </article>
-          <article>
-            <time>2021</time>
-            <h3 data-i18n="teaching.item5.title">Final-year research internship</h3>
-            <p data-i18n="teaching.item5.body">Simulation of the hydration and homogenization of oil-well cement at Laboratoire Navier.</p>
-          </article>
-          <article>
-            <time data-i18n="teaching.mentoringTime">Teaching</time>
-            <h3 data-i18n="teaching.item6.title">Supervision and practical sessions</h3>
-            <p data-i18n="teaching.item6.body">Co-supervised two master’s interns and contributed to practical sessions in soil mechanics.</p>
+          <article class="poster-slot">
+            <span>03</span>
+            <h3 data-i18n="posters.slot3">Research figure</h3>
+            <p data-i18n="posters.placeholder">Placeholder</p>
           </article>
         </div>
       </section>
 
-      <section id="contact" class="contact">
-        <div>
-          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
-          <h2 data-i18n="contact.title">Let’s Talk</h2>
-          <p data-i18n="contact.body">I am interested in postdoctoral opportunities in experimental and numerical rock mechanics, especially underground storage and geothermal systems.</p>
-        </div>
+      <section id="contact" class="card section-card">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.body">
+          I am interested in postdoctoral opportunities in experimental and numerical rock mechanics, underground storage and geothermal systems.
+        </p>
         <div class="contact-links">
           <a href="mailto:junfeng.ren@enpc.fr">junfeng.ren@enpc.fr</a>
           <a href="https://www.researchgate.net/profile/Junfeng-Ren?ev=hdr_xprf">ResearchGate</a>
@@ -179,11 +201,11 @@
       </section>
     </main>
 
-    <footer class="footer">
-      <p data-i18n="footer.copy">© 2026 Junfeng Ren. Built with Codex and served from Colima.</p>
-      <a href="#top" data-i18n="footer.backTop">Back to top</a>
+    <footer class="site-footer">
+      <p data-i18n="footer.updated">Last updated: June 2026</p>
+      <p data-i18n="footer.copy">Built with Codex · Served from Colima</p>
     </footer>
 
-    <script src="script.js?v=20260509-3"></script>
+    <script src="script.js?v=20260604-1"></script>
   </body>
 </html>
