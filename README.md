@@ -42,6 +42,8 @@ python3 -m http.server 8099
 
 某种语言缺少某个键时，页面会回退显示英文，不会留空。
 
+写 CO₂ 时用 `CO<sub>2</sub>`，所在段落用 `data-i18n-html`。不要直接输入“₂”这个字符：网站字体里没有它，浏览器会换成别的字体来显示。浏览器标签页标题和 `<meta>` 描述不经过网站字体，可以直接写“CO₂”。
+
 ### 新增一篇论文
 
 复制 `index.html` 里 `<li class="entry pub">…</li>` 整块，改标题、作者、期刊、链接和 BibTeX。注意两处 id 要成对且全页唯一：按钮的 `aria-controls="bib-xxx"` 与下面的 `<div class="bib" id="bib-xxx">`。
@@ -49,6 +51,16 @@ python3 -m http.server 8099
 ### 新增动态、教育经历
 
 复制对应列表里的一个 `<li class="entry">…</li>`，新文字起一个新的 `data-i18n` 键名，并在 `script.js` 的 `fr`、`zh` 里补上翻译。
+
+动态的日期精确到月，写成 `<time datetime="2026-10">Oct 2026</time>`。`datetime` 里的“年-月”决定显示内容，三种语言会自动按各自格式显示（Oct 2026、oct. 2026、2026 年 10 月）；标签里的英文只在浏览器禁用 JavaScript 时出现。
+
+### 身份或研究方向变了
+
+除了正文，还有几处访客平时看不到的地方要一起改：
+
+1. `index.html` 的 `<head>`：`<meta name="description">`、`og:description`，以及 JSON-LD 里的 `jobTitle`、`knowsAbout` 等。
+2. `script.js` 里 `fr`、`zh` 的 `meta.description`。
+3. 分享预览图 `assets/og-image.png`。它是一张图片，文字改了就要重新生成；换图后把 `og:image` 链接末尾的 `?v=…` 也改掉，否则 Cloudflare 和各社交平台会继续用旧图。
 
 ### 页脚的更新日期
 
