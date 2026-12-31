@@ -29,6 +29,7 @@ python3 -m http.server 8099
 | `styles.css` | 全部样式：字体、配色、地层柱状图、响应式布局、打印样式 |
 | `404.html` | 找不到页面时显示 |
 | `assets/` | 字体、图标、分享预览图；以后的照片、简历、海报也放这里 |
+| `tools/` | 维护时用的检查、截图和分享图生成脚本，不会打包进镜像（见“检查与截图脚本”） |
 | `nginx.conf`、`Dockerfile`、`docker-compose.yml` | 部署配置 |
 
 ## 修改内容
@@ -60,7 +61,7 @@ python3 -m http.server 8099
 
 1. `index.html` 的 `<head>`：`<meta name="description">`、`og:description`，以及 JSON-LD 里的 `jobTitle`、`knowsAbout` 等。
 2. `script.js` 里 `fr`、`zh` 的 `meta.description`。
-3. 分享预览图 `assets/og-image.png`。它是一张图片，文字改了就要重新生成；换图后把 `og:image` 链接末尾的 `?v=…` 也改掉，否则 Cloudflare 和各社交平台会继续用旧图。
+3. 分享预览图 `assets/og-image.png`。它是一张图片，文字改了就要重新生成（见“检查与截图脚本”）；换图后把 `og:image` 链接末尾的 `?v=…` 也改掉，否则 Cloudflare 和各社交平台会继续用旧图。
 
 ### 页脚的更新日期
 
@@ -76,6 +77,36 @@ python3 -m http.server 8099
 
 ```bash
 docker compose up -d --build
+```
+
+## 检查与截图脚本
+
+`tools/` 里的脚本只在维护时使用，不会打包进镜像。它们用 Playwright 驱动 Chromium，第一次使用前安装一次：
+
+```bash
+cd tools && npm install && npx playwright install chromium
+```
+
+| 脚本 | 用途 |
+| --- | --- |
+| `tools/check.js` | 在真实浏览器里检查站点：语言切换、字体、导航、引用复制、手机菜单、320 px 窄屏、禁用 JavaScript、404 页，以及当前内容（身份、动态日期、论文、链接） |
+| `tools/og-image.js` | 重新生成分享预览图 `assets/og-image.png` |
+| `tools/shot-sections.js` | 按栏目给本地文件截图，用来检查版面 |
+| `tools/shot-live.js` | 给运行中的站点截首屏（英、中、法桌面端和英文手机端） |
+
+检查本机容器或线上站点（地址必须由 nginx 提供，`python3 -m http.server` 起的预览没有 404 页，会有一项不通过）：
+
+```bash
+node tools/check.js http://localhost:8099/
+node tools/check.js https://rjfgo.com/
+```
+
+`check.js` 第 9 部分的常量记录的是当前内容：身份、动态月份、论文顺序、页脚日期、链接地址。改了这些内容，要同步改常量，否则对应的检查会不通过。
+
+重新生成分享预览图。图上的那句话写在 `tools/og-image.js` 里，先改那里：
+
+```bash
+node tools/og-image.js . assets/og-image.png
 ```
 
 ## 语言

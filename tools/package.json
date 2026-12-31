@@ -1,0 +1,8 @@
+{
+  "name": "academic-site-tools",
+  "private": true,
+  "description": "Browser checks, screenshots and the share-image generator for the site. Not part of the deployed pages.",
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}
