@@ -32,8 +32,6 @@ const translations = {
     "language.label": "Langue",
 
     "profile.name": "Junfeng Ren",
-    "profile.nameAlt": "任隽丰",
-    "profile.nameAltLang": "zh-Hans",
     "profile.role": "Doctorant en géotechnique",
     "profile.affiliation":
       '<a href="https://ecoledesponts.fr/">École Nationale des Ponts et Chaussées</a>, <a href="https://navier-lab.fr/">Laboratoire Navier</a>',
@@ -136,8 +134,8 @@ const translations = {
     "language.label": "语言",
 
     "profile.name": "任隽丰",
-    "profile.nameAlt": "Junfeng Ren",
-    "profile.nameAltLang": "en",
+    "profile.nameAlt": "Junfeng Ren", // shown beside the Chinese name; empty in English and French
+
     "profile.role": "岩土工程博士生",
     "profile.affiliation":
       '<a href="https://ecoledesponts.fr/" lang="fr">École Nationale des Ponts et Chaussées</a>，<a href="https://navier-lab.fr/" lang="fr">Laboratoire Navier</a>',

@@ -405,6 +405,10 @@ button {
   white-space: nowrap;
 }
 
+.hero__name .hero__name-alt:empty {
+  display: none;
+}
+
 .hero__name .hero__name-alt {
   margin-left: 0.08em;
   color: var(--ink-soft);

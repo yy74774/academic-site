@@ -60,7 +60,7 @@ python3 -m http.server 8099
 
 ### 改完样式或脚本之后
 
-把 `index.html` 里 `styles.css?v=…` 和 `script.js?v=…` 的版本号改成当天日期，访客就不会读到旧缓存；`404.html` 里也引用了 `styles.css?v=…`，一并更新。然后重新构建：
+线上经过 Cloudflare，样式和脚本会被缓存约 4 小时。把 `index.html` 里 `styles.css?v=…` 和 `script.js?v=…` 的版本号改成当天日期，访客就不会读到旧缓存；`404.html` 里也引用了 `styles.css?v=…`，一并更新。然后重新构建：
 
 ```bash
 docker compose up -d --build
